@@ -1,0 +1,15 @@
+{
+  "name": "ankit-kanak-reels",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cricket reels with two three.js characters, Ankit and Kanak",
+  "scripts": {
+    "build": "node build.mjs",
+    "viewer": "node build.mjs viewer",
+    "check:models": "node tools/check-glb.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.17.19",
+    "three": "^0.170.0"
+  }
+}

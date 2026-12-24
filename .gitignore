@@ -1,0 +1,16 @@
+node_modules/
+# Kokoro voice engine, about 490 MB. See README, "Voice engine"
+tts/lib1/
+tts/model/
+tts/sample/
+# Rebuilt from audio/<episode>/raw or source.mp3
+audio/*/voice.wav
+audio/*/voice.f32
+audio/*/before.*
+audio/*/check.cjs
+audio/*/list.json
+audio/test.wav
+out/v1/
+out/tmp.*
+.env
+*.log
